@@ -78,6 +78,6 @@ See `analysis_findings.md` for interpretation and caveats.
 - Add a data-quality report and reconciliation checks.
 
 ## Author
-**[Your Name]**  
+**[Anshul Pachlaniya]**  
 Entry-level Data Analyst | Excel | SQL | Business Analysis
 
